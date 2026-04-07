@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "flock-capes",
+  "version": "${version}",
+  "name": "Flock Capes",
+  "description": "Custom animated capes for whitelisted players. Press C to open the cape menu.",
+  "authors": [
+    "Flock"
+  ],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/flock-capes/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.flock.capemod.FlockCapesMod"
+    ]
+  },
+  "mixins": [
+    "flock-capes.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": ">=1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
